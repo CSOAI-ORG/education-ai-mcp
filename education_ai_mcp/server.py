@@ -5,7 +5,7 @@ EdTech tools for teachers and educators powered by MEOK AI Labs.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 import random
